@@ -1,0 +1,11 @@
+a,b,metric,ci_lo,ci_hi,established
+DART (tools+code),DawidSkene,macro auroc,0.006138116482713315,0.04023671345207791,True
+DART (tools+code),DawidSkene,macro f1,-0.08487742800497326,-0.039289222425264045,True
+DART (tools+code),PowerVoting (gold-fitted),macro f1,0.07349577707257224,0.08816700164243815,True
+DART-tools,DawidSkene,macro auroc,-0.00935339811373825,-0.0005687305384556288,True
+CodeDetector<-DART,CodeDetector<-AtLeastTwo,macro auroc,0.008095737710291906,0.03054518760331618,True
+CodeDetector<-DART,CodeDetector<-AtLeastTwo,macro f1,-0.05178212400888122,0.003734470645270648,False
+CodeDetector<-DART,CodeDetector<-DawidSkene,macro auroc,-0.008183219171698203,0.004323436977086359,False
+CodeDetector<-DART,CodeDetector<-DawidSkene,macro f1,-0.08844161636237678,-0.034818937770066054,True
+CodeDetector<-DART,CodeDetector<-Majority,macro auroc,0.02257353082120873,0.042520566040502424,True
+CodeDetector<-DART,CodeDetector<-Majority,macro f1,-0.008873916842547333,0.0503015992847227,False

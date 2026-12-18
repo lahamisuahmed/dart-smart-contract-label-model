@@ -1,0 +1,78 @@
+{
+ "contracts": 2167,
+ "groups": 1021,
+ "gold_positives": {
+  "access_control": 84,
+  "arithmetic": 715,
+  "denial_service": 153,
+  "reentrancy": 77,
+  "unchecked_low_calls": 259,
+  "bad_randomness": 15,
+  "front_running": 13,
+  "time_manipulation": 506
+ },
+ "families": {
+  "access_control": [
+   [
+    "confuzzius",
+    "maian"
+   ]
+  ],
+  "arithmetic": [
+   [
+    "confuzzius",
+    "oyente",
+    "sfuzz"
+   ],
+   [
+    "slither",
+    "smartcheck"
+   ]
+  ],
+  "denial_service": [],
+  "reentrancy": [
+   [
+    "osiris",
+    "oyente",
+    "smartcheck"
+   ],
+   [
+    "securify",
+    "slither",
+    "solhint"
+   ]
+  ],
+  "unchecked_low_calls": [],
+  "bad_randomness": [],
+  "front_running": [
+   [
+    "osiris",
+    "oyente"
+   ]
+  ],
+  "time_manipulation": [
+   [
+    "osiris",
+    "oyente"
+   ]
+  ]
+ },
+ "coverage": {
+  "access_control": 12,
+  "arithmetic": 9,
+  "denial_service": 6,
+  "reentrancy": 12,
+  "unchecked_low_calls": 8,
+  "bad_randomness": 4,
+  "front_running": 6,
+  "time_manipulation": 10
+ },
+ "seconds": 2694.148066520691,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "folds": 5,
+ "rounds": 2
+}

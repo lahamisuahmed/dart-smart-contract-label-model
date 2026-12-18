@@ -1,0 +1,89 @@
+track,method,cls,f1,auroc,auprc,pos
+label model,AtLeastOne,access_control,0.0863905325443787,,,84
+label model,AtLeastOne,arithmetic,0.5658694770976895,,,715
+label model,AtLeastOne,denial_service,0.3926218708827404,,,153
+label model,AtLeastOne,reentrancy,0.09577819785759294,,,77
+label model,AtLeastOne,unchecked_low_calls,0.3640256959314775,,,259
+label model,AtLeastOne,bad_randomness,0.10344827586206896,,,15
+label model,AtLeastOne,front_running,0.018604651162790697,,,13
+label model,AtLeastOne,time_manipulation,0.751145038167939,,,506
+label model,AtLeastTwo,access_control,0.17320261437908496,,,84
+label model,AtLeastTwo,arithmetic,0.584110075454949,,,715
+label model,AtLeastTwo,denial_service,0.44050632911392407,,,153
+label model,AtLeastTwo,reentrancy,0.10060975609756098,,,77
+label model,AtLeastTwo,unchecked_low_calls,0.7616,,,259
+label model,AtLeastTwo,bad_randomness,0.2608695652173913,,,15
+label model,AtLeastTwo,front_running,0.014634146341463415,,,13
+label model,AtLeastTwo,time_manipulation,0.8043297252289758,,,506
+label model,Majority,access_control,0.16326530612244897,,,84
+label model,Majority,arithmetic,0.529338327091136,,,715
+label model,Majority,denial_service,0.19607843137254902,,,153
+label model,Majority,reentrancy,0.3805309734513274,,,77
+label model,Majority,unchecked_low_calls,0.8636363636363636,,,259
+label model,Majority,bad_randomness,0.26666666666666666,,,15
+label model,Majority,front_running,0.01818181818181818,,,13
+label model,Majority,time_manipulation,0.8130393096836049,,,506
+label model,DawidSkene,access_control,0.38323353293413176,0.7289423450609239,0.28236323769477883,84
+label model,DawidSkene,arithmetic,0.6074847693646649,0.8108772081912579,0.5760237495905983,715
+label model,DawidSkene,denial_service,0.39828693790149894,0.9043233314510842,0.40976872251419727,153
+label model,DawidSkene,reentrancy,0.1079414032382421,0.8272447648045734,0.4068945552356245,77
+label model,DawidSkene,unchecked_low_calls,0.879245283018868,0.9823543219769635,0.8702260074863504,259
+label model,DawidSkene,bad_randomness,0.3333333333333333,0.8791511771995044,0.150826049317288,15
+label model,DawidSkene,front_running,0.013953488372093023,0.6942539818584387,0.02383838571056385,13
+label model,DawidSkene,time_manipulation,0.8291032148900169,0.9560737733590652,0.7927432888217606,506
+label model,DART-tools,access_control,0.3712574850299401,0.7258132729808198,0.2807397825020644,84
+label model,DART-tools,arithmetic,0.6054569077522737,0.8108218228052939,0.5728989322765167,715
+label model,DART-tools,denial_service,0.3974358974358974,0.9058307533539731,0.4099399190226668,153
+label model,DART-tools,reentrancy,0.10649960845732184,0.7870223078357049,0.21784014246981542,77
+label model,DART-tools,unchecked_low_calls,0.879245283018868,0.9823006969233383,0.8718552309235736,259
+label model,DART-tools,bad_randomness,0.3333333333333333,0.8791511771995044,0.150826049317288,15
+label model,DART-tools,front_running,0.013574660633484163,0.6953967573744734,0.02037734165647444,13
+label model,DART-tools,time_manipulation,0.8284023668639053,0.9566294174898211,0.7935771102344827,506
+label model,PowerVoting (gold-fitted),access_control,0.08644168146832445,,,84
+label model,PowerVoting (gold-fitted),arithmetic,0.5810754481033764,,,715
+label model,PowerVoting (gold-fitted),denial_service,0.3926218708827404,,,153
+label model,PowerVoting (gold-fitted),reentrancy,0.09577819785759294,,,77
+label model,PowerVoting (gold-fitted),unchecked_low_calls,0.3640256959314775,,,259
+label model,PowerVoting (gold-fitted),bad_randomness,0.10344827586206896,,,15
+label model,PowerVoting (gold-fitted),front_running,0.02,,,13
+label model,PowerVoting (gold-fitted),time_manipulation,0.7530674846625767,,,506
+label model,DART (tools+code),access_control,0.12220309810671257,0.7667541092289052,0.29286245572534597,84
+label model,DART (tools+code),arithmetic,0.6387096774193548,0.8368953360688898,0.6068534611112402,715
+label model,DART (tools+code),denial_service,0.44680851063829785,0.9244650193741846,0.3850535814517625,153
+label model,DART (tools+code),reentrancy,0.1077752117013087,0.8182097806499721,0.27665665272253825,77
+label model,DART (tools+code),unchecked_low_calls,0.8964285714285715,0.9847006710214257,0.8784010502264228,259
+label model,DART (tools+code),bad_randomness,0.053475935828877004,0.9488847583643123,0.12587305146107533,15
+label model,DART (tools+code),front_running,0.028423772609819122,0.7224483965431041,0.02215920254711437,13
+label model,DART (tools+code),time_manipulation,0.7511177347242921,0.9523924822657907,0.7717900068085932,506
+code-only detector,CodeDetector<-AtLeastTwo,access_control,0.17254901960784313,0.69986054911643,0.12232707634231357,84
+code-only detector,CodeDetector<-AtLeastTwo,arithmetic,0.5180023228803716,0.6752644050164711,0.44138210891983237,715
+code-only detector,CodeDetector<-AtLeastTwo,denial_service,0.3916913946587537,0.9158699560592194,0.3853169013802327,153
+code-only detector,CodeDetector<-AtLeastTwo,reentrancy,0.10965630114566285,0.8458460200086995,0.30240745509342315,77
+code-only detector,CodeDetector<-AtLeastTwo,unchecked_low_calls,0.8226950354609929,0.9781928154569663,0.8030289785793494,259
+code-only detector,CodeDetector<-AtLeastTwo,bad_randomness,0.35294117647058826,0.9110594795539033,0.26055958043118466,15
+code-only detector,CodeDetector<-AtLeastTwo,front_running,0.02932551319648094,0.7329119348617956,0.0134945395050818,13
+code-only detector,CodeDetector<-AtLeastTwo,time_manipulation,0.8132231404958677,0.9482453781592592,0.7853147549381111,506
+code-only detector,CodeDetector<-DART,access_control,0.10880829015544041,0.7094563701620831,0.16467495056428955,84
+code-only detector,CodeDetector<-DART,arithmetic,0.6467615985300873,0.7801652892561984,0.5267918331941908,715
+code-only detector,CodeDetector<-DART,denial_service,0.445468509984639,0.9301361060809628,0.4559156446880166,153
+code-only detector,CodeDetector<-DART,reentrancy,0.11120331950207468,0.8192630336171005,0.14940201632692315,77
+code-only detector,CodeDetector<-DART,unchecked_low_calls,0.8698884758364313,0.9861434885019791,0.8932643234971228,259
+code-only detector,CodeDetector<-DART,bad_randomness,0.03841229193341869,0.940365551425031,0.17018151907185503,15
+code-only detector,CodeDetector<-DART,front_running,0.02706027060270603,0.7587672309120777,0.016639632385176344,13
+code-only detector,CodeDetector<-DART,time_manipulation,0.7563909774436091,0.9415360050257833,0.7398284331183645,506
+code-only detector,CodeDetector<-DawidSkene,access_control,0.4084507042253521,0.7661854468143474,0.33931239143996605,84
+code-only detector,CodeDetector<-DawidSkene,arithmetic,0.5444104134762634,0.7776878768614306,0.5479851559358728,715
+code-only detector,CodeDetector<-DawidSkene,denial_service,0.35609756097560974,0.9139292923392461,0.39644957365003863,153
+code-only detector,CodeDetector<-DawidSkene,reentrancy,0.11308016877637131,0.8121419250605855,0.14865640949548198,77
+code-only detector,CodeDetector<-DawidSkene,unchecked_low_calls,0.8812260536398467,0.9835593679933303,0.8791624521034158,259
+code-only detector,CodeDetector<-DawidSkene,bad_randomness,0.3684210526315789,0.9588909541511772,0.2678680487975194,15
+code-only detector,CodeDetector<-DawidSkene,front_running,0.020942408376963352,0.7407328047996573,0.013625194696243443,13
+code-only detector,CodeDetector<-DawidSkene,time_manipulation,0.8197530864197531,0.928061337400918,0.7444342408901415,506
+code-only detector,CodeDetector<-Majority,access_control,0.06741573033707865,0.6779656173559199,0.2032415051520401,84
+code-only detector,CodeDetector<-Majority,arithmetic,0.3913978494623656,0.6574476487699628,0.4140766296233527,715
+code-only detector,CodeDetector<-Majority,denial_service,0.11320754716981132,0.7904894496693082,0.16699595481526466,153
+code-only detector,CodeDetector<-Majority,reentrancy,0.5,0.8750947616976325,0.5392382960836313,77
+code-only detector,CodeDetector<-Majority,unchecked_low_calls,0.8733459357277883,0.9826345887666642,0.8906046973900276,259
+code-only detector,CodeDetector<-Majority,bad_randomness,0.4,0.9250309789343246,0.2137209190613321,15
+code-only detector,CodeDetector<-Majority,front_running,0.01762114537444934,0.759338618670095,0.014414850302556365,13
+code-only detector,CodeDetector<-Majority,time_manipulation,0.4880503144654088,0.9376833804103915,0.7439034517923905,506

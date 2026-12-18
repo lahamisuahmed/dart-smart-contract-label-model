@@ -1,0 +1,7 @@
+results/*.npz
+__pycache__/
+paper/
+results_log.txt
+results_err.txt
+quick_lm.py
+*.pyc
